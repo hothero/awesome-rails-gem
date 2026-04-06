@@ -22,6 +22,7 @@ The goal is to help every Rails developer to build an awesome Rails product/serv
   * [Production](#production)
   * [Error Logging](#error-logging)
   * [Database](#database)
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Rails gem development orchestration, automated code review, and multi-agent task coordination. MIT licensed.
 
 ## User
 
